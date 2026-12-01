@@ -1,73 +1,82 @@
-<h1 align="center">Hey there 👋, I'm Manokant Parihar</h1>
+<div align="center">
 
-<h3 align="center">🚀 Aspiring Developer | 🤖 AI Enthusiast | 🎓 GitHub Education Pack Member</h3>
+# Hey, I'm Manokant Parihar 👋
 
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=36BCF7&center=true&vCenter=true&width=435&lines=Learning+to+Code+Every+Day+%F0%9F%92%BB;Building+AI+%26+Emotional+Intelligence+Bots+%F0%9F%A4%96;Open+Source+Contributor+%F0%9F%8C%8D;Never+Stop+Learning+%F0%9F%93%9A" alt="Typing SVG" />
-</p>
+### Aspiring Developer · Web Development · AI
 
----
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1200&color=36BCF7&center=true&vCenter=true&width=520&lines=Learning+by+building+%F0%9F%9A%80;Exploring+AI+%26+web+development;Building+projects+one+step+at+a+time" alt="Learning by building, exploring AI and web development" />
 
-### 🧑‍💻 About Me
+[![GitHub](https://img.shields.io/badge/GitHub-Manokantparihar-181717?style=flat-square&logo=github)](https://github.com/Manokantparihar)
+[![Repositories](https://img.shields.io/badge/Explore-My_Projects-0969DA?style=flat-square&logo=github)](https://github.com/Manokantparihar?tab=repositories)
 
-- 🔭 I'm currently working on **[Emotional Intelligence Bot](https://github.com/Manokantparihar/Emotional-intelligence-)**
-- 🌱 I'm currently learning **Web Development, AI/ML, and Programming Fundamentals**
-- 💡 I have the **GitHub Education Pack** — maximizing every tool!
-- 📫 How to reach me: **[GitHub Profile](https://github.com/Manokantparihar)**
-- ⚡ Fun fact: I started coding from my **iPad**! 📱
+</div>
 
 ---
 
-### 🛠️ Languages & Tools I'm Learning
+## 👨‍💻 About me
 
-<p align="left">
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white" />
+I’m learning to build useful things with code—from web projects to AI experiments. My coding journey started on an **iPad**, and I still learn best by making things, exploring how they work, and improving them step by step.
+
+- 🌐 Currently learning **web development and programming fundamentals**
+- 🤖 Exploring **AI and emotionally intelligent applications**
+- 🧩 Interested in how agents can help us understand software
+
+## 🚀 Selected projects
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+
+### 🤖 Agent-assisted exploration
+
+Experimenting with agents that investigate software behavior and code.
+
+[View `rea-2nd` →](https://github.com/Manokantparihar/rea-2nd)
+
+</td>
+<td width="50%" valign="top">
+
+### 🧰 Learning from legacy code
+
+A hands-on workshop exercise exploring an unfamiliar **Node.js and Express** codebase.
+
+[View ShopLedger workshop →](https://github.com/Manokantparihar/shopledger-legacy-workshop)
+
+</td>
+  </tr>
+</table>
+
+## 🛠️ Tools I'm learning
+
+<p>
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
 </p>
+
+## 📈 GitHub activity
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=Manokantparihar&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub stats" />
+<img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=Manokantparihar&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
+
+</div>
+
+## 🧭 What I'm working toward
+
+- Strengthen my **HTML, CSS, JavaScript, and Python** fundamentals
+- Build and share more small projects
+- Learn a modern framework and create a full-stack project
 
 ---
 
-### 📊 GitHub Stats
+<div align="center">
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Manokantparihar&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
-</p>
+**Curious. Consistent. Always building.** ✨
 
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Manokantparihar&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-</p>
-
----
-
-### 🗺️ My Learning Roadmap
-
-- [x] ✅ Set up GitHub account & Education Pack
-- [x] ✅ Complete GitHub Skills — Introduction to GitHub
-- [ ] 🔄 Learn Python,HTML, CSS, JavaScript basics
-- [ ] 🔄 Build 3 small projects
-- [ ] ⏳ Learn a framework (React / Next.js)
-- [ ] ⏳ Build a full-stack project
-- [ ] ⏳ Contribute to open source
-- [ ] ⏳ Deploy portfolio website
-
----
-
-### 🤝 Let's Connect!
-
-<p align="left">
-  <a href="https://github.com/Manokantparihar"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
-</p>
-
----
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Manokantparihar&color=blueviolet&style=for-the-badge" alt="Profile Views" />
-</p>
-
-<p align="center">⭐ <i>"The best time to start coding was yesterday. The next best time is NOW."</i> ⭐</p>
+</div>
